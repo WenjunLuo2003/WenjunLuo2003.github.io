@@ -1,6 +1,6 @@
 <div class="review-summary" aria-label="Peer-review summary">
-    <div><strong>28</strong><span>Verified reviews</span></div>
-    <div><strong>11</strong><span>Journals</span></div>
+    <div><strong>29</strong><span>Verified reviews</span></div>
+    <div><strong>12</strong><span>Journals</span></div>
     <div><strong>2025–2026</strong><span>Recorded period</span></div>
 </div>
 
@@ -51,6 +51,10 @@
         <div class="review-journal-meta"><span>11</span><span>1 review · 2026</span></div>
         <h4>Acta Astronautica</h4>
     </article>
+    <article class="review-journal">
+        <div class="review-journal-meta"><span>12</span><span>1 review · 2026</span></div>
+        <h4>Physica A: Statistical Mechanics and its Applications</h4>
+    </article>
 </div>
 
-<p class="service-source">Verified from public peer-review records contributed by Elsevier Editorial and Web of Science Researcher Profiles to ORCID; last checked November 13, 2026. <a href="https://orcid.org/0009-0007-2738-5325">View ORCID record <span aria-hidden="true">↗</span></a></p>
+<p class="service-source">Verified from public peer-review records contributed by Elsevier Editorial and Web of Science Researcher Profiles to ORCID; last checked December 2, 2026. <a href="https://orcid.org/0009-0007-2738-5325">View ORCID record <span aria-hidden="true">↗</span></a></p>
